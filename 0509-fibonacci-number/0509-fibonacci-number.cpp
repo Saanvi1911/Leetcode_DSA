@@ -1,19 +1,13 @@
 class Solution {
 public:
     int fib(int n) {
-        if (n <= 1) {
-            return n;
+        int a;
+        if (n==0) return 0;
+        else if (n==1) return 1;
+        else if (n>1){
+            a = fib(n-1) + fib(n-2);
+            
         }
-        
-        int prev2 = 0; // F(0)
-        int prev1 = 1; // F(1)
-        
-        for (int i = 2; i <= n; ++i) {
-            int current = prev1 + prev2;
-            prev2 = prev1;
-            prev1 = current;
-        }
-        
-        return prev1;
+       return a;
     }
 };
