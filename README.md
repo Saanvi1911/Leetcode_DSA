@@ -11,11 +11,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
 | ------- |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Array
 |  |
 | ------- |
