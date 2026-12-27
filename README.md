@@ -35,11 +35,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0204-count-primes) |
 | [0347-top-k-frequent-elements](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -92,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
