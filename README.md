@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0204-count-primes) |
 | [0347-top-k-frequent-elements](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0875-koko-eating-bananas](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0875-koko-eating-bananas) |
 | [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -99,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/3842-toggle-light-bulbs) |
+## Binary Search
+|  |
+| ------- |
+| [0875-koko-eating-bananas](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
