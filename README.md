@@ -103,5 +103,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0875-koko-eating-bananas) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Saanvi1911/Leetcode_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
